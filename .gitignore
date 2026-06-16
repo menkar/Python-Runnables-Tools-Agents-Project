@@ -1,0 +1,118 @@
+# ──────────────────────────────────────────────
+# Environment & Secrets  (NEVER commit these)
+# ──────────────────────────────────────────────
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+secrets.json
+credentials.json
+service_account*.json
+config.local.*
+
+# ──────────────────────────────────────────────
+# Python virtual environment
+# ──────────────────────────────────────────────
+.venv/
+venv/
+env/
+ENV/
+.Python
+
+# ──────────────────────────────────────────────
+# Python cache & build artifacts
+# ──────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+eggs/
+parts/
+var/
+sdist/
+develop-eggs/
+.installed.cfg
+lib/
+lib64/
+wheels/
+*.whl
+MANIFEST
+
+# ──────────────────────────────────────────────
+# Testing & coverage
+# ──────────────────────────────────────────────
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml
+*.coveragerc
+nosetests.xml
+test-results/
+.tox/
+.nox/
+
+# ──────────────────────────────────────────────
+# Type checking & linting
+# ──────────────────────────────────────────────
+.mypy_cache/
+.dmypy.json
+dmypy.json
+.ruff_cache/
+.pytype/
+
+# ──────────────────────────────────────────────
+# Jupyter Notebooks checkpoints
+# ──────────────────────────────────────────────
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# ──────────────────────────────────────────────
+# IDE & editor files
+# ──────────────────────────────────────────────
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+.spyderproject
+.spyproject
+.ropeproject
+
+# ──────────────────────────────────────────────
+# OS-generated files
+# ──────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+ehthumbs.db
+
+# ──────────────────────────────────────────────
+# Logs & temporary files
+# ──────────────────────────────────────────────
+*.log
+*.tmp
+*.temp
+*.bak
+*.swp
+*.swo
+
+# ──────────────────────────────────────────────
+# LangChain / LLM run artifacts
+# ──────────────────────────────────────────────
+langchain.db
+chroma_db/
+faiss_index/
+vector_store/
+.langchain/
