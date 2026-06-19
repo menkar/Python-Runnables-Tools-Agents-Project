@@ -4,14 +4,37 @@
 .env
 .env.*
 !.env.example
+.env.local
+.env.development
+.env.production
+.env.test
+.envrc
+
+# API keys, tokens, and credential files
 *.pem
 *.key
 *.p12
 *.pfx
+*.crt
+*.cer
 secrets.json
 credentials.json
 service_account*.json
+api_keys.json
+token.json
+tokens.json
+auth.json
+.oauth
+.netrc
 config.local.*
+settings.local.*
+*.secret
+*.secrets
+
+# Secret directories
+secrets/
+credentials/
+.secrets/
 
 # ──────────────────────────────────────────────
 # Python virtual environment
@@ -21,6 +44,9 @@ venv/
 env/
 ENV/
 .Python
+pipenv/
+.conda/
+conda-env/
 
 # ──────────────────────────────────────────────
 # Python cache & build artifacts
@@ -33,6 +59,7 @@ __pycache__/
 *.so
 *.egg
 *.egg-info/
+.eggs/
 dist/
 build/
 eggs/
@@ -46,6 +73,14 @@ lib64/
 wheels/
 *.whl
 MANIFEST
+pip-log.txt
+pip-delete-this-directory.txt
+
+# ──────────────────────────────────────────────
+# Package manager caches (local only)
+# ──────────────────────────────────────────────
+.pip-cache/
+pip-wheel-metadata/
 
 # ──────────────────────────────────────────────
 # Testing & coverage
@@ -60,6 +95,7 @@ nosetests.xml
 test-results/
 .tox/
 .nox/
+.hypothesis/
 
 # ──────────────────────────────────────────────
 # Type checking & linting
@@ -69,6 +105,7 @@ test-results/
 dmypy.json
 .ruff_cache/
 .pytype/
+.pyre/
 
 # ──────────────────────────────────────────────
 # Jupyter Notebooks checkpoints
@@ -81,6 +118,8 @@ dmypy.json
 # ──────────────────────────────────────────────
 .vscode/
 .idea/
+.cursor/
+*.code-workspace
 *.suo
 *.ntvs*
 *.njsproj
@@ -94,25 +133,79 @@ dmypy.json
 # OS-generated files
 # ──────────────────────────────────────────────
 .DS_Store
+.AppleDouble
+.LSOverride
 Thumbs.db
 desktop.ini
 ehthumbs.db
+$RECYCLE.BIN/
+*.lnk
+~$*
 
 # ──────────────────────────────────────────────
-# Logs & temporary files
+# Logs, debug output & temporary files
 # ──────────────────────────────────────────────
 *.log
+logs/
 *.tmp
 *.temp
 *.bak
 *.swp
 *.swo
+*.orig
+debug/
+output/
+tmp/
+temp/
 
 # ──────────────────────────────────────────────
-# LangChain / LLM run artifacts
+# LangChain / LangGraph / LLM run artifacts
 # ──────────────────────────────────────────────
+.langchain/
+.langgraph/
+.langsmith/
 langchain.db
+langgraph.db
+*.sqlite
+*.sqlite3
+*.db
+
+# Vector stores & embeddings
 chroma_db/
 faiss_index/
 vector_store/
-.langchain/
+embeddings/
+.qdrant/
+pinecone_cache/
+weaviate_data/
+
+# Agent memory, checkpoints & conversation history
+checkpoints/
+agent_memory/
+conversation_history/
+chat_history/
+memory_store/
+agent_state/
+*.pickle
+*.pkl
+
+# Model & Hugging Face caches (downloaded locally)
+.cache/
+.huggingface/
+models/
+downloaded_models/
+model_cache/
+
+# LangSmith / tracing exports
+langsmith/
+traces/
+runs/
+
+# ──────────────────────────────────────────────
+# Tool & agent runtime outputs
+# ──────────────────────────────────────────────
+tool_outputs/
+agent_outputs/
+responses/
+exports/
+*.jsonl
